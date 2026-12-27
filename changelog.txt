@@ -1,3 +1,15 @@
+FLOWER HUB v2.28.0 - 2026-12-27
+- KEY SYSTEM: removed the unused old human-gate helper (RunHumanGate).
+  The key box was already ready at once, so the flow is unchanged.
+- RELEASE CHECKS: verify_hubs.py now compares the Linkvertise 48h/72h
+  links in CONFIG.LinkvertisePlans with checkpoint.html, and the
+  LootLabs static link in the script with lootstart.html.
+- RELEASE CHECKS: verify_hubs.py now compares desktop and mobile glass
+  transparency and blur values, so the two hubs cannot drift apart.
+- DOCS: smoke check counts and the key window layout notes are corrected.
+- Version: hub v2.28.0 / v2.28.0-MOBILE, key system v2.28.0.
+
+===========================================================
 FLOWER HUB v2.27.0 - 2026-11-19
 - SETTINGS: COPY PROFILE CODE / IMPORT PROFILE CODE share the whole setup
   (theme, scale, Menu Key, toggles, sliders, favorites) as a FLOWERPROF1

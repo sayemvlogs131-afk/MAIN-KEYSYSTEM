@@ -1,1 +1,1 @@
-FLOWER HUB v2.27.0: share your whole setup with COPY PROFILE CODE and load a friend's setup with IMPORT PROFILE CODE in Settings. UPDATE HUB NOW saves your profile and reloads the newest build in one click. Join the Discord https://discord.gg/qDYPqjwqYa
+FLOWER HUB v2.28.0: cleanup release. Unused old hold-gate code is removed from the key system, and the key flow is unchanged. Release checks now guard the key links in the web pages against the script, and keep desktop and mobile glass values equal. Join the Discord https://discord.gg/qDYPqjwqYa
