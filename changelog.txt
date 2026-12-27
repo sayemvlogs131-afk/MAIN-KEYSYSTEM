@@ -1,3 +1,16 @@
+FLOWER HUB v2.29.0 - 2026-12-27
+- HUB ART: new profile picture (asset 92402770985605, texture 89348455657332)
+  shown in the sidebar avatar, the header logo and the key window mark.
+- HUB ART: new header banner (asset 104094997945075, texture 83811716939854)
+  behind the hub title.
+- FIXED: CONFIG.ToggleIconAsset and _G.FLOWER_TOGGLE_ICON were documented in
+  v2.15.6 but never applied. A set value now puts the photo on the F button;
+  an empty value keeps the drawn F.
+- SMOKE: both hubs check the banner, avatar and logo images; the key smoke
+  checks the key window mark image.
+- Version: hub v2.29.0 / v2.29.0-MOBILE, key system v2.29.0.
+
+===========================================================
 FLOWER HUB v2.28.0 - 2026-12-27
 - KEY SYSTEM: removed the unused old human-gate helper (RunHumanGate).
   The key box was already ready at once, so the flow is unchanged.
