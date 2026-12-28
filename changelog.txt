@@ -1,3 +1,27 @@
+FLOWER HUB v2.31.0 - 2026-12-28
+- KEY SYSTEM: the HUB CODE was NOCODE0000 for every player (GetPlayerCode
+  called lDigest before the crypto locals existed). It is a real 10-char
+  device code again, so device-locked FLOWER keys unlock only on that device.
+- KEY SYSTEM: a key GUI crash now really writes RBXHub_Error.txt.
+- KEY SYSTEM: the timed key prefix check uses the literal hyphen.
+- PANIC: removed the read-only Lighting.Technology write that stopped the
+  rest of the cleanup. Hitbox sizes, Reach handles, invisibility, the FOV
+  ring, the water platform, the FX folder and FPS Boost now restore on
+  every PANIC. FPS Boost no longer writes that property either.
+- FAVORITES: saved favorites come back from a loaded profile and from a
+  profile code.
+- CONTROLS: Sea Events toggles and sliders, hitbox and aura team checks and
+  the Carry rows show their real value after a tab switch. Hitbox Whole
+  Body uses its real name. Aim Part lists all 8 parts.
+- PROFILE: loading a profile applies FOV and Gravity at once.
+- INVISIBLE: turning Invisible off after a respawn restores the new body.
+- MOBILE: Silent Aim uses the GetAimPart fallback like desktop.
+- MINOR: Trigger Bot checks HumanoidRootPart; CreateKeybind uses the theme
+  accent directly.
+- SMOKE: new key and hub checks cover all fixes above.
+- Version: hub v2.31.0 / v2.31.0-MOBILE, key system v2.31.0.
+
+===========================================================
 FLOWER HUB v2.30.0 - 2026-12-28
 - SEA EVENTS: turning one boat feature off no longer runs Cleanup() and
   wipes the helpers of the other active boat features. The loop cleans up
